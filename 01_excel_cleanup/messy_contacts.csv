@@ -1,0 +1,281 @@
+Name,E-mail,Phone #,City,Signup Date,Last Order,status
+  Grace Chen,Grace.Chen46@Example.org,+1 215 555 0684,Camden,2026-03-03,,
+  John Smith,John.Smith83@example.com ,+1 215 555 0608,New York,10/23/2026,n/a,active 
+  Linh Ali,Linh.Ali31@example.com ,2155550535,phila,08/14/2026,"$1,200.50",Active
+  wei Rossi,wei.Rossi87@example.com,215.555.0936,"Philadelphia, PA",2025-09-02,  450 ,active 
+  Aisha Khan,Aisha.Khan97@example.com,(215) 555-0035,Camden,"Apr 25, 2025", $75.00,Active
+  Grace Nguyen,Grace.Nguyen31@example.net,+1 215 555 0164,phila,09/10/2026,1200.5,
+  wei Smith,WEI.SMITH22@EXAMPLE.NET,+1 215 555 0342,New York,"Oct 05, 2025",  450 ,Active
+  DAVID Lopez,DAVID.LOPEZ58@EXAMPLE.ORG,215.555.0860,New York,27-Jul-26,  450 ,Active
+  wei Brown,wei.Brown62@example.net,215.555.0573,"Philadelphia, PA",28-Feb-25,"$1,200.50",Inactive
+  Carlos Brown,Carlos.Brown67@example.com ,2155550529,Philadelphia,27-Sep-26,  450 ,Inactive
+  Aisha Patel,Aisha.Patel52@example.com ,(215) 555-0012,Camden,"Apr 21, 2026",,Active
+  Maria Chen,Maria.Chen72@example.com,215.555.0042,phila,"Sep 10, 2025",,inactive
+John Garcia,john.garcia52@example.com ,(215) 555-0147,Camden,09/28/2025,  450 ,Active
+  Omar Brown,Omar.Brown14@example.com,2155550803,Philadelphia,2026-06-28,1200.5,inactive
+  DAVID Smith,DAVID.Smith16@example.com,(215) 555-0256,Philadelphia,29-Sep-26,  450 ,Active
+  John Lopez,John.Lopez1@example.com,+1 215 555 0304,phila,"Nov 21, 2025","$1,200.50",
+  Emily Patel,Emily.Patel67@Example.org,(215) 555-0332,"Philadelphia, PA","Jul 29, 2026",,
+  Grace Rossi,Grace.Rossi69@Example.org,(215) 555-0543,phila,04/03/2026,"$1,200.50",inactive
+  Emily Lopez,Emily.Lopez72@example.com ,2155550538,New York,"Dec 28, 2025",,Inactive
+  DAVID Garcia,DAVID.Garcia88@Example.org,+1 215 555 0573,"Philadelphia, PA",08-Aug-26,"$1,200.50",Active
+  wei Garcia,wei.Garcia97@example.com ,(215) 555-0055,Phila.,2025-11-18,,Active
+  Emily Smith,Emily.Smith14@example.com,2155550929,Phila.,02/03/2026,USD 980,inactive
+  Carlos Smith,Carlos.Smith40@example.net,215.555.0954,Camden,"Jul 05, 2025",n/a,inactive
+  Aisha Patel,Aisha.Patel73@example.com,(215) 555-0645,Philadelphia,"Jul 06, 2025",USD 980,Active
+  Emily Rossi,Emily.Rossi25@example.net,215.555.0519,Phila.,10/21/2026,USD 980,active 
+  Emily Patel,Emily.Patel38@example.net,(215) 555-0846,NYC,15-Sep-25,USD 980,inactive
+  Grace Tran,Grace.Tran71@example.net,2155550206,Camden,"Aug 15, 2025",  450 ,Inactive
+  Sofia Tran,SOFIA.TRAN54@EXAMPLE.COM,215.555.0496,NYC,2025-07-11,n/a,active 
+  DAVID Nguyen,DAVID.Nguyen55@example.com,+1 215 555 0803,NYC,07/14/2025, $75.00,
+  wei Smith,wei.Smith84@Example.org,2155550825,New York,04-Jun-25,n/a,active 
+  John Garcia,John.Garcia18@example.net,+1 215 555 0802,Philadelphia,08/02/2026,,Active
+  Maria Lopez,MARIA.LOPEZ43@EXAMPLE.NET,(215) 555-0126,NYC,26-Aug-25,,ACTIVE
+  Carlos Rossi,Carlos.Rossi94@example.net,(215) 555-0062,New York,12-Nov-26,,
+  wei Nguyen,WEI.NGUYEN5@EXAMPLE.NET,215.555.0176,Philadelphia,2025-08-29,USD 980,ACTIVE
+  DAVID Chen,DAVID.Chen86@example.com,+1 215 555 0793,Cherry Hill,04/05/2026,"$1,200.50",Active
+  raj Brown,raj.Brown91@example.com,+1 215 555 0480,phila,11-Apr-25,n/a,active 
+  raj Brown,raj.Brown71@example.net,(215) 555-0684,"Philadelphia, PA",2025-06-21,1200.5,
+  raj Lopez,RAJ.LOPEZ13@EXAMPLE.COM ,215.555.0665,New York,09/09/2025,"$1,200.50",Inactive
+  Sofia Chen,Sofia.Chen22@example.com,215.555.0510,New York,"May 19, 2026",1200.5,
+  Linh Nguyen,Linh.Nguyen48@example.com,215.555.0719,New York,2025-02-07,USD 980,Active
+  Emily Smith,Emily.Smith47@Example.org,+1 215 555 0588,"Philadelphia, PA",2026-05-26,,ACTIVE
+  Linh Garcia,Linh.Garcia64@example.com ,(215) 555-0431,NYC,"Aug 02, 2025",1200.5,inactive
+  John Smith,John.Smith99@example.com,2155550623,NYC,07/14/2025, $75.00,
+  Carlos Chen,Carlos.Chen19@example.com ,+1 215 555 0822,"Philadelphia, PA",2026-11-30,$310.00,Active
+  John Kim,John.Kim75@example.com ,2155550678,Phila.,12/29/2025, $75.00,inactive
+  Maria Khan,Maria.Khan39@example.net,215.555.0151,phila,2026-01-29,  450 ,ACTIVE
+  Emily Lopez,Emily.Lopez3@example.com ,215.555.0908,"Philadelphia, PA","Aug 07, 2026",  450 ,ACTIVE
+  raj Kim,raj.Kim32@example.com,ext 44, ,05/12/2026,1200.5,Active
+  Carlos Nguyen,Carlos.Nguyen16@example.com,+1 215 555 0485,New York,"Sep 09, 2026", $75.00,Inactive
+  Maria Lopez,MARIA.LOPEZ24@EXAMPLE.NET,(215) 555-0927,NYC,06-Oct-25, $75.00,Inactive
+  Omar Smith,Omar.Smith24@example.com,(215) 555-0543,Philadelphia,01/09/2026,USD 980,active 
+  John Nguyen,John.Nguyen87@Example.org,2155550481,phila,12-Jan-26,1200.5,
+  Linh Smith,LINH.SMITH78@EXAMPLE.COM,+1 215 555 0531,New York,12/20/2025,"$1,200.50",ACTIVE
+  John Garcia,JOHN.GARCIA52@EXAMPLE.COM,(215) 555-0147,Camden,09/28/2025,  450 ,Active
+  Grace Smith,GRACE.SMITH19@EXAMPLE.COM ,2155550566,NYC,"Jul 04, 2025", $75.00,active 
+  DAVID Lopez,DAVID.LOPEZ58@EXAMPLE.ORG,215.555.0860,New York,27-Jul-26,  450 ,Active
+John Nguyen,john.nguyen87@example.org ,2155550481,phila,12-Jan-26,1200.5,
+  Carlos Garcia,CARLOS.GARCIA65@EXAMPLE.NET,2155550599,NYC,04/22/2026,"$1,200.50",inactive
+  raj Patel,RAJ.PATEL58@EXAMPLE.NET,215.555.0826,Camden,21-Jan-26,,Inactive
+  Omar Tran,Omar.Tran29@example.com,2155550050,Camden,"Mar 05, 2025",n/a,active 
+  DAVID Kim,DAVID.Kim27@example.com ,(215) 555-0633,Cherry Hill,"Mar 06, 2025",,inactive
+  Grace Patel,Grace.Patel21@example.com ,(215) 555-0444,NYC,28-Jul-25,"$1,200.50",Inactive
+  Emily Brown,EMILY.BROWN37@EXAMPLE.ORG,2155550276,Philadelphia,11/30/2025,USD 980,inactive
+  Sofia Ali,SOFIA.ALI54@EXAMPLE.ORG,(215) 555-0270,New York,2025-04-30, $75.00,Inactive
+  Emily Nguyen,Emily.Nguyen33@example.com,(215) 555-0208,"Philadelphia, PA",2025-05-25,n/a,ACTIVE
+  Emily Lopez,Emily.Lopez9@example.com,215.555.0947,"Philadelphia, PA",15-Jun-25,  450 ,active 
+  Aisha Lopez,Aisha.Lopez51@example.com ,215.555.0820,phila,02/15/2026,1200.5,Inactive
+  Omar Lopez,Omar.Lopez55@example.com,2155550496,Phila.,25-Nov-25,,Inactive
+  DAVID Rossi,DAVID.Rossi36@example.com ,(215) 555-0028,Cherry Hill,"Dec 31, 2025",USD 980,
+  Omar Lopez,Omar.Lopez96@example.net,(215) 555-0319,Cherry Hill,03/04/2026,  450 ,Inactive
+  Omar Lopez,Omar.Lopez96@example.net,(215) 555-0319,Cherry Hill,03/04/2026,  450 ,Inactive
+  Omar Smith,Omar.Smith56@example.com ,call me,Phl,05/05/2026,"$1,200.50",active 
+  Emily Kim,Emily.Kim53@Example.org,(215) 555-0646,NYC,2026-05-01, $75.00,Inactive
+  Omar Khan,Omar.Khan34@Example.org,(215) 555-0173,Phila.,29-Mar-25, $75.00,active 
+  Linh Garcia,LINH.GARCIA36@EXAMPLE.ORG,2155550779,"Philadelphia, PA",31-Mar-25,1200.5,active 
+  DAVID Rossi,DAVID.Rossi43@example.net,(215) 555-0393,phila,03/28/2026,n/a,Active
+  John Ali,John.Ali53@example.net,215.555.0101,Phila.,03/11/2025,n/a,Inactive
+  Sofia Nguyen,Sofia.Nguyen24@Example.org,215.555.0813,New York,03-Nov-25,"$1,200.50",
+  John Rossi,John.Rossi25@example.com,(215) 555-0263,Camden,06-Mar-25,n/a,inactive
+  Aisha Patel,Aisha.Patel18@Example.org,+1 215 555 0603,New York,08/21/2026,USD 980,active 
+  raj Tran,raj.Tran7@example.net,(215) 555-0405,Cherry Hill,"Sep 10, 2026",USD 980,inactive
+  raj Patel,raj.Patel71@example.com ,215.555.0092,phila,03/13/2025,"$1,200.50",
+  wei Brown,WEI.BROWN42@EXAMPLE.COM,2155550717,Phila.,"Jun 12, 2026",USD 980,Active
+Aisha Patel,aisha.patel52@example.com  ,(215) 555-0012,Camden,"Apr 21, 2026",,Active
+  Aisha Smith,Aisha.Smith65@Example.org,215.555.0299,Camden,"Sep 15, 2025", $75.00,active 
+  DAVID Ali,DAVID.ALI1@EXAMPLE.COM ,2155550270,phila,2025-09-08, $75.00,
+  Grace Chen,Grace.Chen41@example.com,+1 215 555 0385,Cherry Hill,03-Mar-26, $75.00,Inactive
+  John Kim,JOHN.KIM88@EXAMPLE.COM ,2155550371,Camden,2025-12-13,1200.5,active 
+  Emily Khan,Emily.Khan29@Example.org,+1 215 555 0651,NYC,06/30/2026, $75.00,active 
+  Aisha Tran,Aisha.Tran7@example.com,(215) 555-0022,phila,31-Oct-26,n/a,inactive
+  Sofia Patel,Sofia.Patel64@Example.org,2155550834,Camden,09/15/2025,  450 ,inactive
+  Emily Nguyen,Emily.Nguyen30@example.com ,215.555.0104,New York,2025-03-24,1200.5,Inactive
+  Grace Kim,Grace.Kim62@example.com,215.555.0012,phila,11/08/2025,  450 ,
+  DAVID Chen,DAVID.Chen44@example.com ,+1 215 555 0706,Camden,04/24/2025,,inactive
+  Maria Brown,Maria.Brown51@example.net,(215) 555-0238,New York,12/30/2025, $75.00,active 
+  wei Nguyen,wei.Nguyen68@example.com ,215.555.0668,NYC,15-Jul-25,"$1,200.50",ACTIVE
+  Sofia Garcia,Sofia.Garcia64@example.com ,2155550672,"Philadelphia, PA",11/06/2026,n/a,ACTIVE
+  Emily Patel,Emily.Patel99@example.com,+1 215 555 0117,New York,2025-06-22,,ACTIVE
+  wei Lopez,wei.Lopez95@Example.org,2155550005,NYC,09/11/2026, $75.00,
+  Aisha Rossi,Aisha.Rossi33@Example.org,2155550083,Cherry Hill,11/22/2026,,Inactive
+  DAVID Nguyen,DAVID.Nguyen68@example.net,(215) 555-0776,Camden,31-May-25,,active 
+  DAVID Garcia,DAVID.GARCIA20@EXAMPLE.COM,2155550217,phila,2025-03-26,  450 ,active 
+  raj Garcia,raj.Garcia56@example.net,215.555.0367,Philadelphia,2025-03-10,"$1,200.50",
+  Carlos Smith,Carlos.Smith34@example.com,(215) 555-0820,phila,12-Oct-26,n/a,Active
+  Omar Brown,Omar.Brown86@example.com ,215.555.0361,Phila.,"Aug 20, 2025",  450 ,ACTIVE
+  Aisha Rossi,Aisha.Rossi82@example.com,(215) 555-0961,phila,19-Jun-25,  450 ,ACTIVE
+  Emily Lopez,Emily.Lopez91@example.com ,(215) 555-0050,New York,03/19/2026,1200.5,ACTIVE
+  John Smith,JOHN.SMITH24@EXAMPLE.ORG,(215) 555-0415,phila,2025-03-05,1200.5,inactive
+  Omar Kim,Omar.Kim6@example.com ,(215) 555-0217,phila,09/03/2026,,Active
+  Carlos Smith,Carlos.Smith25@example.com ,+1 215 555 0226,Cherry Hill,09/06/2025,n/a,active 
+  wei Tran,wei.Tran19@Example.org,+1 215 555 0853,New York,13-Feb-25,USD 980,inactive
+  Grace Kim,Grace.Kim81@example.com ,(215) 555-0300,Camden,2025-05-29,  450 ,
+  Aisha Chen,Aisha.Chen67@example.net,(215) 555-0303,Cherry Hill,2026-09-23,USD 980,
+  Carlos Chen,Carlos.Chen19@example.com ,+1 215 555 0822,"Philadelphia, PA",2026-07-04,n/a,ACTIVE
+  Sofia Brown,Sofia.Brown42@Example.org,(215) 555-0453,New York,01/29/2025,,
+  Carlos Smith,Carlos.Smith85@example.net,(215) 555-0052,"Philadelphia, PA",15-Oct-25,,Inactive
+  John Lopez,John.Lopez1@example.com,+1 215 555 0304,phila,"Nov 21, 2025","$1,200.50",
+  Grace Patel,Grace.Patel21@example.com ,(215) 555-0444,NYC,28-Jul-25,"$1,200.50",Inactive
+  raj Patel,raj.Patel6@example.com,(215) 555-0828,Camden,10-Apr-26, $75.00,
+  Grace Rossi,Grace.Rossi66@example.com,215.555.0401,Cherry Hill,2025-08-04,,ACTIVE
+  DAVID Ali,DAVID.Ali26@example.com ,215.555.0423,Camden,2025-07-21, $75.00,ACTIVE
+  Carlos Garcia,Carlos.Garcia44@example.net,(215) 555-0767,Phila.,2025-05-28,  450 ,active 
+  Aisha Garcia,Aisha.Garcia96@Example.org,+1 215 555 0910,phila,"Sep 26, 2026", $75.00,Active
+  raj Garcia,raj.Garcia72@example.net,(215) 555-0035,New York,2025-01-29, $75.00,inactive
+  Emily Patel,Emily.Patel67@Example.org,(215) 555-0332,"Philadelphia, PA","Jul 29, 2026",,
+  DAVID Chen,DAVID.Chen59@Example.org,215.555.0966,Philadelphia,24-Jan-26,n/a,inactive
+  wei Lopez,wei.Lopez95@Example.org,2155550005,NYC,09/11/2026, $75.00,
+Linh Chen,linh.chen80@example.com ,+1 215 555 0893,New York,04-Mar-26,  450 ,
+  Emily Lopez,Emily.Lopez9@example.com,215.555.0947,"Philadelphia, PA",15-Jun-25,  450 ,active 
+  Aisha Kim,AISHA.KIM45@EXAMPLE.COM,215.555.0414,phila,14-Oct-26, $75.00,Inactive
+  Linh Chen,Linh.Chen47@example.com,(215) 555-0971,NYC,07/04/2026,"$1,200.50",
+  Carlos Nguyen,Carlos.Nguyen8@example.net,215.555.0123,Phila.,"Oct 26, 2026","$1,200.50",Active
+  Maria Patel,Maria.Patel83@example.com,(215) 555-0432,Camden,"Feb 09, 2026",USD 980,inactive
+  Maria Khan,Maria.Khan48@example.com,+1 215 555 0259,phila,13-Jan-25,  450 ,Inactive
+Aisha Smith,aisha.smith37@example.com ,215.555.0269,Cherry Hill,12-May-26,1200.5,active 
+  Grace Lopez,Grace.Lopez82@example.com ,+1 215 555 0540,phila,2025-05-12,,ACTIVE
+  Emily Rossi,Emily.Rossi25@Example.org,215.555.0560,phila,14-Mar-26,"$1,200.50",active 
+  DAVID Lopez,DAVID.LOPEZ49@EXAMPLE.ORG,+1 215 555 0699,Phila.,03/02/2026,1200.5,
+  Linh Brown,Linh.Brown42@example.com ,2155550782,Phila.,2025-06-08,1200.5,
+  raj Nguyen,raj.Nguyen81@example.com ,215.555.0388,Philadelphia,2026-09-08,  450 ,Inactive
+  Maria Patel,Maria.Patel83@example.com,(215) 555-0432,Camden,"Feb 09, 2026",USD 980,inactive
+  John Kim,John.Kim78@example.com ,+1 215 555 0787,Philadelphia,"Jan 12, 2026", $75.00,Active
+  Linh Kim,Linh.Kim63@example.net,215.555.0134,Phila.,04/23/2025, $75.00,Active
+  Grace Rossi,Grace.Rossi34@Example.org,(215) 555-0866,"Philadelphia, PA","Sep 16, 2025",,Inactive
+  Grace Brown,Grace.Brown88@example.com ,(215) 555-0467,phila,"Sep 25, 2026",  450 ,
+  wei Garcia,wei.Garcia41@example.net,215.555.0301,Cherry Hill,24-Oct-26,  450 ,ACTIVE
+  John Khan,John.Khan81@example.com ,+1 215 555 0630,Philadelphia,06/02/2025,  450 ,Inactive
+  John Garcia,John.Garcia69@example.com,+1 215 555 0204,NYC,2026-08-28, $75.00,active 
+  Aisha Nguyen,Aisha.Nguyen77@example.com,2155550370,Phila.,11/24/2025,n/a,Inactive
+  DAVID Ali,DAVID.ALI49@EXAMPLE.NET,+1 215 555 0271,Cherry Hill,2026-02-08,n/a,Inactive
+  Aisha Patel,Aisha.Patel73@example.com,(215) 555-0645,Philadelphia,2026-11-30,$310.00,Active
+  Sofia Garcia,Sofia.Garcia98@example.com ,2155550932,Camden,01/16/2025,1200.5,active 
+  raj Ali,raj.Ali93@example.com ,(215) 555-0820,phila,12/07/2025,  450 ,active 
+  wei Rossi,wei.Rossi66@example.net,+1 215 555 0980,Camden,08/30/2026,n/a,
+  Omar Garcia,Omar.Garcia71@example.com,2155550087,"Philadelphia, PA",2026-10-25,"$1,200.50",
+  Omar Smith,Omar.Smith92@Example.org,+1 215 555 0147,Philadelphia,02-Dec-26,USD 980,
+  wei Chen,wei.Chen19@example.com ,call me,Wilmington,01/16/2025,"$1,200.50",active 
+  DAVID Rossi,DAVID.Rossi80@example.com ,(215) 555-0003,New York,07/03/2025,  450 ,Inactive
+  wei Rossi,wei.Rossi83@Example.org,+1 215 555 0892,phila,07/21/2026,n/a,active 
+  Maria Ali,Maria.Ali70@example.net,2155550565,phila,2025-02-04,1200.5,ACTIVE
+  raj Garcia,raj.Garcia6@Example.org,+1 215 555 0785,Cherry Hill,06-May-26,"$1,200.50",
+  Sofia Chen,Sofia.Chen36@example.com,(215) 555-0080,phila,04/22/2025,USD 980,Inactive
+  raj Ali,raj.Ali60@example.net,(215) 555-0963,New York,2025-12-22,1200.5,active 
+  Linh Chen,Linh.Chen80@example.com,+1 215 555 0893,New York,04-Mar-26,  450 ,
+  wei Nguyen,WEI.NGUYEN5@EXAMPLE.NET,215.555.0176,Philadelphia,2026-11-30,$310.00,Active
+  Aisha Smith,Aisha.Smith37@example.com,215.555.0269,Cherry Hill,12-May-26,1200.5,active 
+  John Tran,John.Tran6@Example.org,215.555.0228,Cherry Hill,2025-09-02,n/a,Inactive
+  Carlos Patel,Carlos.Patel10@example.com ,(215) 555-0013,Cherry Hill,14-Feb-26,  450 ,Active
+  Linh Rossi,Linh.Rossi42@example.net,(215) 555-0482,Cherry Hill,"Oct 31, 2026",USD 980,Inactive
+  Linh Chen,Linh.Chen80@example.com,+1 215 555 0893,New York,04-Mar-26,  450 ,
+  raj Garcia,raj.Garcia18@example.net,(215) 555-0377,Camden,11/03/2026,n/a,Inactive
+  DAVID Smith,DAVID.SMITH1@EXAMPLE.ORG,215.555.0623,phila,2026-03-27,1200.5,ACTIVE
+  Emily Chen,Emily.Chen69@example.com,(215) 555-0074,"Philadelphia, PA",2026-02-09,USD 980,Active
+  Grace Rossi,Grace.Rossi14@example.com,215.555.0422,phila,"Oct 03, 2025",  450 ,Inactive
+  Emily Garcia,EMILY.GARCIA27@EXAMPLE.COM ,2155550554,Cherry Hill,12-Aug-26,n/a,Inactive
+  wei Ali,wei.Ali58@example.net,2155550394,Cherry Hill,04-Mar-26, $75.00,ACTIVE
+  Maria Chen,Maria.Chen93@Example.org,(215) 555-0282,Phila.,2026-04-29,  450 ,ACTIVE
+  Linh Lopez,Linh.Lopez48@example.com,215.555.0326,Phila.,23-Sep-26,1200.5,
+  Aisha Lopez,Aisha.Lopez22@Example.org,ext 44,Wilmington,05/10/2026,"$1,200.50",Inactive
+  raj Smith,raj.Smith98@example.com,215.555.0295,phila,"Jun 21, 2026","$1,200.50",
+  John Garcia,JOHN.GARCIA19@EXAMPLE.COM,215.555.0353,Philadelphia,2025-04-20,"$1,200.50",
+  Aisha Patel,AISHA.PATEL55@EXAMPLE.COM ,215.555.0256,NYC,10/07/2026,  450 ,
+  Emily Khan,Emily.Khan4@Example.org,2155550403,New York,"May 25, 2026","$1,200.50",ACTIVE
+  Grace Ali,Grace.Ali24@example.com,215.555.0695,Camden,2026-10-20,  450 ,Inactive
+  Sofia Patel,Sofia.Patel68@example.com,+1 215 555 0708,Cherry Hill,2026-03-27,1200.5,ACTIVE
+  Carlos Brown,Carlos.Brown64@example.com,215.555.0670,Camden,12/20/2025,USD 980,inactive
+  raj Ali,raj.Ali85@example.net,+1 215 555 0096,"Philadelphia, PA",10-May-25,USD 980,Inactive
+  raj Tran,raj.Tran73@Example.org,2155550187,Phila.,"Jul 20, 2025","$1,200.50",ACTIVE
+  Maria Khan,Maria.Khan39@example.net,215.555.0151,phila,2026-01-29,  450 ,ACTIVE
+  Maria Ali,Maria.Ali70@example.net,2155550565,phila,2025-02-04,1200.5,ACTIVE
+  DAVID Kim,DAVID.Kim13@Example.org,2155550057,"Philadelphia, PA",25-Oct-26,USD 980,inactive
+  raj Garcia,raj.Garcia69@example.com,215.555.0654,Camden,"Feb 09, 2026",,ACTIVE
+  Sofia Smith,Sofia.Smith35@Example.org,2155550948,"Philadelphia, PA",2025-12-14,"$1,200.50",active 
+  Sofia Khan,Sofia.Khan60@Example.org,215.555.0236,Camden,2025-11-16,USD 980,inactive
+  Omar Garcia,Omar.Garcia30@example.com ,+1 215 555 0330,Phila.,09-Apr-26,"$1,200.50",active 
+  John Chen,John.Chen14@example.com ,+1 215 555 0982,Philadelphia,2026-10-15, $75.00,
+  Emily Tran,Emily.Tran79@example.net,215.555.0331,Camden,"Sep 16, 2025", $75.00,active 
+  Omar Chen,OMAR.CHEN3@EXAMPLE.NET,+1 215 555 0822,"Philadelphia, PA","Oct 05, 2025","$1,200.50",active 
+  raj Smith,raj.Smith98@example.com,215.555.0295,phila,2026-11-30,$310.00,Active
+  John Garcia,John.Garcia93@example.com,2155550861,Cherry Hill,17-Jun-26,n/a,
+  Omar Khan,Omar.Khan32@example.com,215.555.0560,Camden,2026-05-02,  450 ,Active
+  Carlos Chen,Carlos.Chen64@example.com,2155550400,Camden,09/11/2025,1200.5,Inactive
+  Emily Tran,EMILY.TRAN55@EXAMPLE.COM,call me,Wilmington,06-Sep-25,"$1,200.50",inactive
+  Aisha Khan,Aisha.Khan90@example.net,215.555.0825,Cherry Hill,"Apr 05, 2025",USD 980,inactive
+  Sofia Smith,Sofia.Smith65@example.com ,2155550078,"Philadelphia, PA",2025-10-24,USD 980,inactive
+  Omar Patel,OMAR.PATEL41@EXAMPLE.ORG,(215) 555-0263,NYC,05/03/2025,,Inactive
+  Omar Lopez,Omar.Lopez19@Example.org,(215) 555-0592,Cherry Hill,09/14/2025,1200.5,active 
+  Aisha Patel,AISHA.PATEL40@EXAMPLE.COM,2155550442,New York,"Feb 14, 2026",1200.5,Active
+  Omar Brown,Omar.Brown14@example.com,2155550803,Philadelphia,2026-06-28,1200.5,inactive
+Carlos Garcia,carlos.garcia44@example.net ,(215) 555-0767,Phila.,2025-05-28,  450 ,active 
+John Tran,john.tran91@example.com ,2155550053,Cherry Hill,2025-05-26,1200.5,Active
+  DAVID Brown,DAVID.Brown93@example.com,(215) 555-0014,Phila.,"May 15, 2025",n/a,active 
+  DAVID Brown,DAVID.Brown10@Example.org,(215) 555-0102,New York,"Apr 20, 2025",n/a,Active
+Maria Lopez,maria.lopez43@example.net ,(215) 555-0126,NYC,26-Aug-25,,ACTIVE
+  raj Lopez,RAJ.LOPEZ13@EXAMPLE.COM ,215.555.0665,New York,09/09/2025,"$1,200.50",Inactive
+  Maria Smith,Maria.Smith97@Example.org,2155550629,New York,2026-02-25,,inactive
+  Carlos Patel,Carlos.Patel64@example.com,+1 215 555 0983,"Philadelphia, PA","Sep 10, 2026",1200.5,ACTIVE
+  Maria Brown,Maria.Brown49@Example.org,2155550816,"Philadelphia, PA",21-Jul-26, $75.00,inactive
+  John Ali,John.Ali27@example.net,2155550725,NYC,"Feb 09, 2026",n/a,inactive
+  John Nguyen,John.Nguyen83@example.com,2155550579,Philadelphia,2025-01-21,  450 ,Inactive
+  Sofia Lopez,Sofia.Lopez66@example.com ,(215) 555-0120,Phila.,"Sep 16, 2026",1200.5,Inactive
+  Sofia Brown,Sofia.Brown54@example.net,+1 215 555 0664,NYC,05-Oct-26,n/a,Inactive
+  Linh Garcia,Linh.Garcia64@example.com ,(215) 555-0431,NYC,"Aug 02, 2025",1200.5,inactive
+  John Tran,John.Tran78@example.com,+1 215 555 0890,Camden,"Oct 29, 2026", $75.00,active 
+  Linh Kim,Linh.Kim2@example.com ,2155550068,Phila.,"Feb 19, 2026",n/a,Inactive
+  Emily Kim,Emily.Kim92@example.com ,+1 215 555 0797,Philadelphia,08-Sep-25,n/a,Active
+  John Smith,John.Smith84@example.com,(215) 555-0904,Phila.,"Mar 04, 2025",  450 ,inactive
+  Emily Smith,Emily.Smith7@Example.org,215.555.0122,"Philadelphia, PA",2025-10-28,n/a,ACTIVE
+DAVID Ali,david.ali26@example.com  ,215.555.0423,Camden,2025-07-21, $75.00,ACTIVE
+  wei Chen,wei.Chen34@example.net,2155550003,Cherry Hill,10/03/2025,USD 980,Active
+  Maria Patel,MARIA.PATEL58@EXAMPLE.ORG,2155550995,Phila.,06/25/2026, $75.00,inactive
+  Carlos Chen,Carlos.Chen13@example.com ,215.555.0764,"Philadelphia, PA",04/24/2026,  450 ,
+  wei Rossi,wei.Rossi83@Example.org,+1 215 555 0892,phila,07/21/2026,n/a,active 
+  Maria Tran,Maria.Tran8@example.com ,2155550673,phila,12/23/2025, $75.00,
+  Maria Tran,MARIA.TRAN58@EXAMPLE.COM ,+1 215 555 0196,NYC,2025-03-06,"$1,200.50",Inactive
+  Carlos Chen,Carlos.Chen19@example.com ,+1 215 555 0822,"Philadelphia, PA",2026-07-04,n/a,ACTIVE
+  John Ali,John.Ali62@example.com ,(215) 555-0522,Philadelphia,12/05/2025, $75.00,
+  John Rossi,John.Rossi18@example.com ,+1 215 555 0523,Camden,06/04/2026,"$1,200.50",ACTIVE
+  Emily Lopez,Emily.Lopez3@example.com ,215.555.0908,"Philadelphia, PA",2026-11-30,$310.00,Active
+  John Lopez,JOHN.LOPEZ39@EXAMPLE.COM ,(215) 555-0939,Philadelphia,2026-07-21, $75.00,active 
+  DAVID Chen,DAVID.Chen37@example.net,2155550591,Camden,"Oct 28, 2025",1200.5,inactive
+  raj Tran,raj.Tran73@Example.org,2155550187,Phila.,"Jul 20, 2025","$1,200.50",ACTIVE
+  Carlos Khan,Carlos.Khan32@Example.org,215.555.0190,"Philadelphia, PA",26-Mar-26,1200.5,Active
+  Grace Lopez,Grace.Lopez82@example.com ,+1 215 555 0540,phila,2025-05-12,,ACTIVE
+  John Rossi,John.Rossi82@example.com ,(215) 555-0622,Phila.,11/19/2025,"$1,200.50",inactive
+  Omar Kim,Omar.Kim6@example.com ,(215) 555-0217,phila,09/03/2026,,Active
+  Linh Khan,Linh.Khan74@example.com ,215.555.0684,Philadelphia,"Aug 21, 2025",,
+  Omar Khan,OMAR.KHAN86@EXAMPLE.NET,(215) 555-0217,Phila.,15-Mar-26, $75.00,active 
+  DAVID Tran,DAVID.Tran29@example.com,2155550267,New York,16-Jul-25,"$1,200.50",ACTIVE
+  Maria Chen,Maria.Chen47@Example.org,+1 215 555 0975,Camden,2026-06-21,n/a,
+  Omar Nguyen,Omar.Nguyen85@example.com,(215) 555-0854,"Philadelphia, PA","Oct 21, 2026",  450 ,active 
+  John Tran,John.Tran91@example.com,2155550053,Cherry Hill,2025-05-26,1200.5,Active
+  wei Khan,wei.Khan14@example.net,2155550383,phila,02/15/2025,,ACTIVE
+  Carlos Nguyen,Carlos.Nguyen16@example.com,+1 215 555 0485,New York,"Sep 09, 2026", $75.00,Inactive
+  DAVID Ali,DAVID.Ali68@example.com,215.555.0931,"Philadelphia, PA",2026-03-16, $75.00,Active
+  Aisha Lopez,AISHA.LOPEZ87@EXAMPLE.ORG,+1 215 555 0436,Camden,21-Jan-26,  450 ,active 
+  Carlos Patel,Carlos.Patel76@Example.org,2155550785,Cherry Hill,04/10/2025,USD 980,active 
+  raj Brown,RAJ.BROWN26@EXAMPLE.NET,+1 215 555 0431,Cherry Hill,2026-02-18,USD 980,ACTIVE
+  Sofia Lopez,SOFIA.LOPEZ60@EXAMPLE.COM ,+1 215 555 0475,"Philadelphia, PA",13-Jun-26, $75.00,Active
+  raj Ali,RAJ.ALI40@EXAMPLE.COM,215.555.0635,New York,"Jan 16, 2026",1200.5,Active
+  Omar Garcia,Omar.Garcia71@example.com ,2155550740,NYC,11-Feb-25,n/a,Active
+  John Khan,John.Khan9@Example.org,2155550098,Camden,"Jun 02, 2025", $75.00,ACTIVE
+  Omar Khan,Omar.Khan38@example.net,(215) 555-0798,Cherry Hill,06-Jul-26,USD 980,
+  wei Smith,wei.Smith65@example.net,2155550891,Camden,2025-03-28,n/a,Inactive
+  raj Smith,raj.Smith74@Example.org,215.555.0283,"Philadelphia, PA",02/23/2026,1200.5,active 
+  John Ali,John.Ali89@example.net,+1 215 555 0348,New York,2025-03-21,n/a,Active
+  Carlos Rossi,Carlos.Rossi87@example.com,2155550428,Philadelphia,2026-01-19,1200.5,inactive
+  Omar Khan,Omar.Khan32@example.com,215.555.0560,Camden,2026-05-02,  450 ,Active
+  raj Smith,raj.Smith57@Example.org,(215) 555-0213,Philadelphia,2025-07-15,"$1,200.50",Active
+  Carlos Khan,CARLOS.KHAN38@EXAMPLE.COM ,(215) 555-0399,Camden,09/01/2025,1200.5,
+  Emily Brown,Emily.Brown71@example.net,,Phl,06/09/2025,1200.5,active 
+  Carlos Khan,Carlos.Khan43@example.com ,215.555.0001,"Philadelphia, PA",01/01/2026,"$1,200.50",inactive
+  John Smith,John.Smith83@example.com ,+1 215 555 0608,New York,10/23/2026,n/a,active 
+  DAVID Nguyen,DAVID.Nguyen55@example.com,+1 215 555 0803,NYC,07/14/2025, $75.00,
+  wei Chen,wei.Chen37@example.net,2155550351,Camden,"Apr 29, 2026",USD 980,
+  wei Garcia,wei.Garcia97@example.com ,(215) 555-0055,Phila.,2025-11-18,,Active
+  Linh Brown,Linh.Brown42@example.com ,2155550782,Phila.,2025-06-08,1200.5,
+  wei Chen,WEI.CHEN72@EXAMPLE.COM,+1 215 555 0256,"Philadelphia, PA",16-Apr-25,"$1,200.50",Active
+  Grace Khan,Grace.Khan28@example.com ,+1 215 555 0808,Phila.,08/08/2026,n/a,Active
+Emily Rossi,emily.rossi25@example.org ,215.555.0560,phila,14-Mar-26,"$1,200.50",active 
